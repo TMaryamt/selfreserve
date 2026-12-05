@@ -6,7 +6,7 @@ services.py
 
 import requests
 
-from .models import Food, SelfProfile
+from .models import Food, FoodPrice, SelfProfile
 from .self_client import SelfClient, SelfError
 
 
@@ -54,14 +54,14 @@ def get_logged_in_client(user):
 
 def update_food_catalog(menu):
     """
-    همه غذاهای این منو (حتی وعده‌های غیرفعال) را به فهرست غذاهای ما اضافه میکند.
+    همه غذاهای این منو (حتی وعده‌های غیرفعال) و قیمت‌هایشان را ذخیره میکند.
     menu همان جواب خام سلف است (client.get_menu()).
     """
     for day in menu:
         for meal in day.get("Meals", []):
             type_names = {t["ID"]: t["Name"] for t in meal.get("FoodTypeMenu", [])}
             for food in meal.get("FoodMenu", []):
-                Food.objects.update_or_create(
+                food_obj, _ = Food.objects.update_or_create(
                     food_id=food["FoodId"],
                     defaults={
                         "name": " ".join(food["FoodName"].split()),
@@ -69,3 +69,14 @@ def update_food_catalog(menu):
                         "food_type_name": type_names.get(food["FoodType"], ""),
                     },
                 )
+                # مبلغ پرداختی دانشجو برای هر سلفی که این غذا را میدهد
+                for self_item in food.get("SelfMenu", []):
+                    # قیمت کامل 0 یعنی سلف هنوز قیمتی تعریف نکرده؛ آن را ذخیره نمیکنیم
+                    if self_item["Price"] <= 0:
+                        continue
+                    FoodPrice.objects.update_or_create(
+                        food=food_obj,
+                        meal_id=meal["MealId"],
+                        self_id=self_item["SelfId"],
+                        defaults={"student_price": self_item["Price"] - self_item["Yarane"]},
+                    )

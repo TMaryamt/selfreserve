@@ -11,6 +11,7 @@ from django.contrib.auth.models import User
 from django.contrib.auth.password_validation import validate_password
 from django.core.exceptions import ValidationError as DjangoValidationError
 from django.core.mail import EmailMessage
+from django.db import transaction
 from django.utils import timezone
 from rest_framework import status
 from rest_framework.authtoken.models import Token
@@ -23,9 +24,11 @@ from reservations.models import SelfProfile
 
 from .models import PasswordReset, Profile
 from .serializers import (
+    ChangePasswordSerializer,
     ForgotPasswordSerializer,
     RegisterSerializer,
     ResetPasswordSerializer,
+    UpdateAccountSerializer,
 )
 
 RESET_LIFETIME = timedelta(minutes=10)  # عمر لینک بازیابی رمز
@@ -157,6 +160,73 @@ class ResetPasswordView(APIView):
         Token.objects.filter(user=user).delete()
 
         return Response({"detail": "رمز عبور با موفقیت تغییر کرد"})
+
+
+# ------------------------------------------------------------
+# ویرایش حساب و تغییر رمز (برای بخش تنظیمات)
+# ------------------------------------------------------------
+class AccountView(APIView):
+    def get(self, request):
+        """اطلاعات حساب کاربر (همان خروجی me)."""
+        return Response(user_data(request.user))
+
+    def patch(self, request):
+        """نام، نام خانوادگی، ایمیل و شماره تلفن را تغییر میدهد (هر کدام که فرستاده شود)."""
+        serializer = UpdateAccountSerializer(data=request.data, context={"request": request})
+        serializer.is_valid(raise_exception=True)
+        d = serializer.validated_data
+        user = request.user
+
+        with transaction.atomic():
+            if "first_name" in d:
+                user.first_name = d["first_name"].strip().capitalize()
+            if "last_name" in d:
+                user.last_name = d["last_name"].strip().capitalize()
+            if "email" in d:
+                user.email = d["email"]
+            user.save()
+
+            if "phone_number" in d:
+                profile, _ = Profile.objects.get_or_create(
+                    user=user, defaults={"phone_number": d["phone_number"]}
+                )
+                profile.phone_number = d["phone_number"]
+                profile.save()
+
+        return Response(user_data(user))
+
+
+class ChangePasswordView(APIView):
+    def post(self, request):
+        """رمز را با دانستن رمز فعلی عوض میکند."""
+        serializer = ChangePasswordSerializer(data=request.data)
+        serializer.is_valid(raise_exception=True)
+        d = serializer.validated_data
+        user = request.user
+
+        if not user.check_password(d["old_password"]):
+            return Response(
+                {"old_password": ["رمز فعلی اشتباه است"]},
+                status=status.HTTP_400_BAD_REQUEST,
+            )
+        if d["old_password"] == d["new_password"]:
+            return Response(
+                {"new_password": ["رمز جدید باید با رمز فعلی فرق کند"]},
+                status=status.HTTP_400_BAD_REQUEST,
+            )
+        try:
+            validate_password(d["new_password"], user=user)
+        except DjangoValidationError as error:
+            return Response({"new_password": list(error.messages)}, status=status.HTTP_400_BAD_REQUEST)
+
+        user.set_password(d["new_password"])
+        user.save()
+
+        # همه توکن‌های قبلی (دستگاه‌های دیگر) باطل میشوند و برای همین دستگاه توکن تازه میدهیم
+        Token.objects.filter(user=user).delete()
+        token = Token.objects.create(user=user)
+
+        return Response({"detail": "رمز عبور تغییر کرد", "token": token.key})
 
 
 # ------------------------------------------------------------

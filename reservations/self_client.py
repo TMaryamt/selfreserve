@@ -29,6 +29,7 @@ PASSWORD_FIELD = "password"
 
 MENU_PATH = "/api/v0/Reservation"    # API برنامه غذایی (از F12 پیدا شد)
 RESERVE_PATH = "/api/v0/Reservation" # رزرو و لغو، هر دو با POST به همین آدرس (از F12 پیدا شد)
+CREDIT_PATH = "/api/v0/Credit"       # موجودی کیف پول (فقط یک عدد به ریال)
 
 # درخواست‌های API در مرورگر هدر Authorization نداشتند، پس فعلاً فقط با کوکی کار میکنیم.
 # اگر API خطای 401 داد، این را True کن.
@@ -161,6 +162,24 @@ class SelfClient:
         # navigation=0 یعنی هفته جاری؛ lastdate خالی است (مثل مرورگر)
         return self.api_get(MENU_PATH, params={"lastdate": "", "navigation": 0})
 
+    def get_week_menu(self, weeks_ahead=0):
+        """
+        منوی هفته جاری (0) یا هفته‌های بعد (1، 2، ...).
+        سلف هفته بعد را فقط وقتی میدهد که تاریخ آخرین روز هفته قبل (شمسی) را در lastdate بفرستیم.
+        """
+        menu = self.get_menu()
+        for _ in range(weeks_ahead):
+            if not menu:
+                raise SelfError("منوی سلف خالی است")
+            menu = self.api_get(
+                MENU_PATH, params={"lastdate": menu[-1]["DayDate"], "navigation": 1}
+            )
+        return menu
+
+    def get_credit(self):
+        """موجودی کیف پول سلف (ریال)."""
+        return int(self.api_get(CREDIT_PATH))
+
     def get_open_meals(self, menu=None):
         """
         از جواب کامل سایت فقط وعده‌هایی را برمیگرداند که الان قابل رزرو هستند
@@ -275,13 +294,17 @@ class SelfClient:
     # --------------------------------------------------------
     # 4) رزروهای ثبت‌شده و لغو
     # --------------------------------------------------------
-    def get_reservations(self):
+    def get_reservations(self, menu=None):
         """
         فهرست مرتب رزروهای ثبت‌شده. هر مورد علاوه بر خود رزرو (reserved)،
         اطلاعات روز و وعده را هم دارد، چون برای لغو لازم است.
+        اگر menu داده نشود، منوی هفته جاری گرفته میشود.
         """
+        if menu is None:
+            menu = self.get_menu()
+
         found = []
-        for day in self.get_menu():
+        for day in menu:
             for meal_index, meal in enumerate(day.get("Meals", [])):
                 for reserved in meal.get("LastReserved", []):
                     found.append({

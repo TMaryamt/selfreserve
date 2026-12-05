@@ -95,3 +95,67 @@ class MealSlot(models.Model):
     class Meta:
         ordering = ["day_of_week", "meal_id"]
         unique_together = [("user", "day_of_week", "meal_id")]
+
+
+class ReservationSchedule(models.Model):
+    """
+    تنظیم کلی برنامه رزرو هر کاربر:
+    آیا رزرو خودکار فعال است و در چه بازه‌ای از تاریخ (خالی یعنی بدون محدودیت).
+    """
+
+    user = models.OneToOneField(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
+    is_active = models.BooleanField(default=False)
+    start_date = models.DateField(null=True, blank=True)
+    end_date = models.DateField(null=True, blank=True)
+
+
+class SkippedDate(models.Model):
+    """روزهایی که کاربر رزرو نمیخواهد (مثل تعطیلی یا سفر)."""
+
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
+    date = models.DateField()
+
+    class Meta:
+        ordering = ["date"]
+        unique_together = [("user", "date")]
+
+
+class FoodPrice(models.Model):
+    """
+    آخرین مبلغی که دانشجو برای هر غذا (در هر وعده و هر سلف) میپردازد.
+    مبلغ پرداختی = قیمت کامل منهای یارانه. برای برآورد هزینه استفاده میشود.
+    """
+
+    food = models.ForeignKey(Food, on_delete=models.CASCADE, related_name="prices")
+    meal_id = models.PositiveSmallIntegerField()  # 1 صبحانه، 2 ناهار، 3 شام
+    self_id = models.IntegerField()
+    student_price = models.IntegerField()  # ریال
+    updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        unique_together = [("food", "meal_id", "self_id")]
+
+
+class ReservationLog(models.Model):
+    """
+    نتیجه رزرو خودکار برای هر وعده (هر روز و وعده فقط یک ردیف، که با هر اجرا به‌روز میشود).
+    status: reserved (رزرو شد)، skipped (رزرو نشد، دلیلش در message)، failed (خطا از سلف)
+    """
+
+    RESERVED = "reserved"
+    SKIPPED = "skipped"
+    FAILED = "failed"
+
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
+    date = models.DateField()
+    meal_id = models.PositiveSmallIntegerField()
+    status = models.CharField(max_length=10)
+    message = models.CharField(max_length=300, blank=True)
+    food_name = models.CharField(max_length=300, blank=True)
+    self_name = models.CharField(max_length=200, blank=True)
+    price = models.IntegerField(null=True, blank=True)
+    updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        ordering = ["-date", "meal_id"]
+        unique_together = [("user", "date", "meal_id")]

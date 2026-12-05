@@ -87,3 +87,37 @@ class ResetPasswordSerializer(serializers.Serializer):
         if data["password"] != data["confirm_password"]:
             raise serializers.ValidationError({"confirm_password": "رمزها یکسان نیستند"})
         return data
+
+
+class UpdateAccountSerializer(serializers.Serializer):
+    # همه فیلدها اختیاری‌اند: فیلدی که نفرستی، همان‌طور که بود میماند
+    first_name = serializers.CharField(max_length=150, required=False)
+    last_name = serializers.CharField(max_length=150, required=False)
+    email = serializers.EmailField(required=False)
+    phone_number = serializers.CharField(max_length=15, required=False)
+
+    def validate_email(self, value):
+        value = value.lower().strip()
+        user = self.context["request"].user
+        # ایمیل خود کاربر تکراری حساب نمیشود
+        if User.objects.filter(email=value).exclude(pk=user.pk).exists():
+            raise serializers.ValidationError("این ایمیل قبلاً ثبت شده است")
+        return value
+
+    def validate_phone_number(self, value):
+        value = value.strip()
+        user = self.context["request"].user
+        if Profile.objects.filter(phone_number=value).exclude(user=user).exists():
+            raise serializers.ValidationError("این شماره تلفن متعلق به حساب دیگری است")
+        return value
+
+
+class ChangePasswordSerializer(serializers.Serializer):
+    old_password = serializers.CharField(write_only=True)
+    new_password = serializers.CharField(write_only=True)
+    confirm_password = serializers.CharField(write_only=True)
+
+    def validate(self, data):
+        if data["new_password"] != data["confirm_password"]:
+            raise serializers.ValidationError({"confirm_password": "رمزها یکسان نیستند"})
+        return data
