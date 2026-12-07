@@ -1,0 +1,2443 @@
+[
+  {
+    "GroupId": 1023,
+    "DayId": 0,
+    "DayDate": "1405/09/14",
+    "MiladiDayDate": "2026-12-05T00:00:00",
+    "DayTitle": "شنبه",
+    "DayState": 0,
+    "DayStateTitle": "فعال",
+    "ActiveDay": false,
+    "Meals": [
+      {
+        "Id": 1,
+        "Date": "1405/09/14",
+        "MiladiDayDate": "2026-12-5",
+        "DayName": "شنبه",
+        "MealId": 1,
+        "MealName": "صبحانه",
+        "MealState": 5,
+        "CanChangeSelf": false,
+        "MealStateTitle": "برنامه رزرو تعریف نشده است",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 1,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [],
+        "FoodMenu": [],
+        "LastReserved": []
+      },
+      {
+        "Id": 2,
+        "Date": "1405/09/14",
+        "MiladiDayDate": "2026-12-5",
+        "DayName": "شنبه",
+        "MealId": 2,
+        "MealName": "ناهار",
+        "MealState": 1,
+        "CanChangeSelf": false,
+        "MealStateTitle": "رزرو شده ها",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 1,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [
+          {
+            "ID": 1,
+            "Name": "غذا",
+            "_Total": 0
+          }
+        ],
+        "FoodMenu": [
+          {
+            "FoodId": 10,
+            "FoodName": "چلو جوجه کباب",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 11,
+                "SelfName": "مجتمع کوثر (15خرداد)",
+                "Price": 3600000,
+                "Yarane": 3100000,
+                "ShowPrice": 3600000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 15,
+                "SelfName": "سلف سرویس دختران",
+                "Price": 3600000,
+                "Yarane": 3100000,
+                "ShowPrice": 3600000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 16,
+                "SelfName": "سلف سرویس پسران",
+                "Price": 3600000,
+                "Yarane": 3100000,
+                "ShowPrice": 3600000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 17,
+                "SelfName": "دانشکده معماری وشهرسازی",
+                "Price": 3600000,
+                "Yarane": 3100000,
+                "ShowPrice": 3600000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 172,
+            "FoodName": "کوکتل ساده",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 1750000,
+                "Yarane": 1700000,
+                "ShowPrice": 1750000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 170,
+            "FoodName": "چیز برگر",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 1950000,
+                "Yarane": 1900000,
+                "ShowPrice": 1950000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 166,
+            "FoodName": "هات داگ ساده",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 2,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 0,
+                "Yarane": 0,
+                "ShowPrice": 0,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 177,
+            "FoodName": "فیله مرغ",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 3500000,
+                "Yarane": 3000000,
+                "ShowPrice": 3500000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 169,
+            "FoodName": "سوسیس بندری (بوفه- مکمل )",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 2500000,
+                "Yarane": 2150000,
+                "ShowPrice": 2500000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          }
+        ],
+        "LastReserved": []
+      },
+      {
+        "Id": 3,
+        "Date": "1405/09/14",
+        "MiladiDayDate": "2026-12-5",
+        "DayName": "شنبه",
+        "MealId": 3,
+        "MealName": "شام",
+        "MealState": 1,
+        "CanChangeSelf": false,
+        "MealStateTitle": "رزرو شده ها",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 1,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [
+          {
+            "ID": 1,
+            "Name": "غذا",
+            "_Total": 0
+          }
+        ],
+        "FoodMenu": [
+          {
+            "FoodId": 115,
+            "FoodName": "فلافل +گوجه+خیارشور +نان",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 11,
+                "SelfName": "مجتمع کوثر (15خرداد)",
+                "Price": 2500000,
+                "Yarane": 2150000,
+                "ShowPrice": 2500000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 15,
+                "SelfName": "سلف سرویس دختران",
+                "Price": 2500000,
+                "Yarane": 2150000,
+                "ShowPrice": 2500000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 43,
+            "FoodName": "کوکو سیب زمینی+ گوجه +خیار شور +نان",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 11,
+                "SelfName": "مجتمع کوثر (15خرداد)",
+                "Price": 2300000,
+                "Yarane": 1950000,
+                "ShowPrice": 2300000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 15,
+                "SelfName": "سلف سرویس دختران",
+                "Price": 2300000,
+                "Yarane": 1950000,
+                "ShowPrice": 2300000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 165,
+            "FoodName": "کوکتل تنوری",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 3550000,
+                "Yarane": 3050000,
+                "ShowPrice": 3550000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 178,
+            "FoodName": "لقمه کوبیده مرغ",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 1950000,
+                "Yarane": 1900000,
+                "ShowPrice": 1950000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 167,
+            "FoodName": "ژامبون",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 1700000,
+                "Yarane": 1650000,
+                "ShowPrice": 1700000,
+                "MaxReserveCount": 74,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 167,
+            "FoodName": "ژامبون",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 1950000,
+                "Yarane": 1900000,
+                "ShowPrice": 1950000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          }
+        ],
+        "LastReserved": []
+      }
+    ]
+  },
+  {
+    "GroupId": 1023,
+    "DayId": 1,
+    "DayDate": "1405/09/15",
+    "MiladiDayDate": "2026-12-06T00:00:00",
+    "DayTitle": "یکشنبه",
+    "DayState": 0,
+    "DayStateTitle": "فعال",
+    "ActiveDay": false,
+    "Meals": [
+      {
+        "Id": 4,
+        "Date": "1405/09/15",
+        "MiladiDayDate": "2026-12-6",
+        "DayName": "یکشنبه",
+        "MealId": 1,
+        "MealName": "صبحانه",
+        "MealState": 5,
+        "CanChangeSelf": false,
+        "MealStateTitle": "برنامه رزرو تعریف نشده است",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 1,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [],
+        "FoodMenu": [],
+        "LastReserved": []
+      },
+      {
+        "Id": 5,
+        "Date": "1405/09/15",
+        "MiladiDayDate": "2026-12-6",
+        "DayName": "یکشنبه",
+        "MealId": 2,
+        "MealName": "ناهار",
+        "MealState": 1,
+        "CanChangeSelf": false,
+        "MealStateTitle": "رزرو شده ها",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 0,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [
+          {
+            "ID": 1,
+            "Name": "غذا",
+            "_Total": 0
+          }
+        ],
+        "FoodMenu": [
+          {
+            "FoodId": 12,
+            "FoodName": "استامبلی مرغ+ماست یا سالاد",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 11,
+                "SelfName": "مجتمع کوثر (15خرداد)",
+                "Price": 2700000,
+                "Yarane": 2200000,
+                "ShowPrice": 2700000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 15,
+                "SelfName": "سلف سرویس دختران",
+                "Price": 2700000,
+                "Yarane": 2200000,
+                "ShowPrice": 2700000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 16,
+                "SelfName": "سلف سرویس پسران",
+                "Price": 2700000,
+                "Yarane": 2200000,
+                "ShowPrice": 2700000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 17,
+                "SelfName": "دانشکده معماری وشهرسازی",
+                "Price": 2700000,
+                "Yarane": 2200000,
+                "ShowPrice": 2700000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 47,
+            "FoodName": "چلو خورشت قیمه",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 11,
+                "SelfName": "مجتمع کوثر (15خرداد)",
+                "Price": 3400000,
+                "Yarane": 2900000,
+                "ShowPrice": 3400000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 15,
+                "SelfName": "سلف سرویس دختران",
+                "Price": 3400000,
+                "Yarane": 2900000,
+                "ShowPrice": 3400000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 16,
+                "SelfName": "سلف سرویس پسران",
+                "Price": 3400000,
+                "Yarane": 2900000,
+                "ShowPrice": 3400000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 17,
+                "SelfName": "دانشکده معماری وشهرسازی",
+                "Price": 3400000,
+                "Yarane": 2900000,
+                "ShowPrice": 3400000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 166,
+            "FoodName": "هات داگ ساده",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 1950000,
+                "Yarane": 1900000,
+                "ShowPrice": 1950000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 173,
+            "FoodName": "برگر ساده",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 1550000,
+                "Yarane": 1500000,
+                "ShowPrice": 1550000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 169,
+            "FoodName": "سوسیس بندری (بوفه- مکمل )",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 2500000,
+                "Yarane": 2150000,
+                "ShowPrice": 2500000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 115,
+            "FoodName": "فلافل +گوجه+خیارشور +نان",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 1950000,
+                "Yarane": 1900000,
+                "ShowPrice": 1950000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          }
+        ],
+        "LastReserved": [
+          {
+            "Id": 5,
+            "FoodId": 12,
+            "FoodName": "استامبلی مرغ+ماست یا سالاد",
+            "FoodType": 1,
+            "FoodTypeTitle": "غذا",
+            "MealId": 2,
+            "SelfId": 11,
+            "SelfName": "مجتمع کوثر (15خرداد)",
+            "Price": 500000,
+            "Yarane": 2200000,
+            "ReserveState": 1,
+            "PriceType": 2,
+            "Count": 1,
+            "Op": 1,
+            "OpCategory": 1,
+            "OpTitle": "رزرو غذا اینترنتی",
+            "DeviceId": 28,
+            "EatedDateTime": "1405/09/15 12:27:52",
+            "IdentificationTypeID": 2,
+            "ReserveNumber": "91468785",
+            "ReserveId": 2884978,
+            "AdminCanSee": true
+          }
+        ]
+      },
+      {
+        "Id": 6,
+        "Date": "1405/09/15",
+        "MiladiDayDate": "2026-12-6",
+        "DayName": "یکشنبه",
+        "MealId": 3,
+        "MealName": "شام",
+        "MealState": 1,
+        "CanChangeSelf": false,
+        "MealStateTitle": "رزرو شده ها",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 1,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [
+          {
+            "ID": 1,
+            "Name": "غذا",
+            "_Total": 0
+          }
+        ],
+        "FoodMenu": [
+          {
+            "FoodId": 63,
+            "FoodName": "خوراک سوسیس بندری+ گوجه+ نان",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 11,
+                "SelfName": "مجتمع کوثر (15خرداد)",
+                "Price": 2600000,
+                "Yarane": 2100000,
+                "ShowPrice": 2600000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 15,
+                "SelfName": "سلف سرویس دختران",
+                "Price": 2600000,
+                "Yarane": 2100000,
+                "ShowPrice": 2600000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 169,
+            "FoodName": "سوسیس بندری (بوفه- مکمل )",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 2250000,
+                "Yarane": 1900000,
+                "ShowPrice": 2250000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 172,
+            "FoodName": "کوکتل ساده",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 1750000,
+                "Yarane": 1700000,
+                "ShowPrice": 1750000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 173,
+            "FoodName": "برگر ساده",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 2500000,
+                "Yarane": 2150000,
+                "ShowPrice": 2500000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 175,
+            "FoodName": "هات داگ سبزیجات",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 2500000,
+                "Yarane": 2150000,
+                "ShowPrice": 2500000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          }
+        ],
+        "LastReserved": []
+      }
+    ]
+  },
+  {
+    "GroupId": 1023,
+    "DayId": 2,
+    "DayDate": "1405/09/16",
+    "MiladiDayDate": "2026-12-07T00:00:00",
+    "DayTitle": "دوشنبه",
+    "DayState": 2,
+    "DayStateTitle": "غیرفعال",
+    "ActiveDay": false,
+    "Meals": [
+      {
+        "Id": 7,
+        "Date": "1405/09/16",
+        "MiladiDayDate": "2026-12-7",
+        "DayName": "دوشنبه",
+        "MealId": 1,
+        "MealName": "صبحانه",
+        "MealState": 5,
+        "CanChangeSelf": false,
+        "MealStateTitle": "برنامه رزرو تعریف نشده است",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 1,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [],
+        "FoodMenu": [],
+        "LastReserved": []
+      },
+      {
+        "Id": 8,
+        "Date": "1405/09/16",
+        "MiladiDayDate": "2026-12-7",
+        "DayName": "دوشنبه",
+        "MealId": 2,
+        "MealName": "ناهار",
+        "MealState": 6,
+        "CanChangeSelf": false,
+        "MealStateTitle": "امکان رزرو در وعده و روز جاری فراهم نیست",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 1,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [
+          {
+            "ID": 1,
+            "Name": "غذا",
+            "_Total": 0
+          }
+        ],
+        "FoodMenu": [
+          {
+            "FoodId": 3,
+            "FoodName": "چلو کباب کوبیده",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 11,
+                "SelfName": "مجتمع کوثر (15خرداد)",
+                "Price": 3750000,
+                "Yarane": 3250000,
+                "ShowPrice": 3750000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 15,
+                "SelfName": "سلف سرویس دختران",
+                "Price": 3750000,
+                "Yarane": 3250000,
+                "ShowPrice": 3750000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 16,
+                "SelfName": "سلف سرویس پسران",
+                "Price": 3750000,
+                "Yarane": 3250000,
+                "ShowPrice": 3750000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 17,
+                "SelfName": "دانشکده معماری وشهرسازی",
+                "Price": 3750000,
+                "Yarane": 3250000,
+                "ShowPrice": 3750000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 165,
+            "FoodName": "کوکتل تنوری",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 3550000,
+                "Yarane": 3050000,
+                "ShowPrice": 3550000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 167,
+            "FoodName": "ژامبون",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 1700000,
+                "Yarane": 1650000,
+                "ShowPrice": 1700000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 175,
+            "FoodName": "هات داگ سبزیجات",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 2500000,
+                "Yarane": 2150000,
+                "ShowPrice": 2500000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 173,
+            "FoodName": "برگر ساده",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 2500000,
+                "Yarane": 2150000,
+                "ShowPrice": 2500000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          }
+        ],
+        "LastReserved": []
+      },
+      {
+        "Id": 9,
+        "Date": "1405/09/16",
+        "MiladiDayDate": "2026-12-7",
+        "DayName": "دوشنبه",
+        "MealId": 3,
+        "MealName": "شام",
+        "MealState": 6,
+        "CanChangeSelf": false,
+        "MealStateTitle": "امکان رزرو در وعده و روز جاری فراهم نیست",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 1,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [
+          {
+            "ID": 1,
+            "Name": "غذا",
+            "_Total": 0
+          }
+        ],
+        "FoodMenu": [
+          {
+            "FoodId": 30,
+            "FoodName": "ماکارونی+ترشی یا سالاد",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 11,
+                "SelfName": "مجتمع کوثر (15خرداد)",
+                "Price": 2700000,
+                "Yarane": 2200000,
+                "ShowPrice": 2700000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 15,
+                "SelfName": "سلف سرویس دختران",
+                "Price": 2700000,
+                "Yarane": 2200000,
+                "ShowPrice": 2700000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 173,
+            "FoodName": "برگر ساده",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 1550000,
+                "Yarane": 1500000,
+                "ShowPrice": 1550000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 168,
+            "FoodName": "هات داک تنوری",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 3800000,
+                "Yarane": 3300000,
+                "ShowPrice": 3800000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 178,
+            "FoodName": "لقمه کوبیده مرغ",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 1950000,
+                "Yarane": 1900000,
+                "ShowPrice": 1950000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 167,
+            "FoodName": "ژامبون",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 1950000,
+                "Yarane": 1900000,
+                "ShowPrice": 1950000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          }
+        ],
+        "LastReserved": []
+      }
+    ]
+  },
+  {
+    "GroupId": 1023,
+    "DayId": 3,
+    "DayDate": "1405/09/17",
+    "MiladiDayDate": "2026-12-08T00:00:00",
+    "DayTitle": "سه شنبه",
+    "DayState": 0,
+    "DayStateTitle": "فعال",
+    "ActiveDay": true,
+    "Meals": [
+      {
+        "Id": 10,
+        "Date": "1405/09/17",
+        "MiladiDayDate": "2026-12-8",
+        "DayName": "سه شنبه",
+        "MealId": 1,
+        "MealName": "صبحانه",
+        "MealState": 4,
+        "CanChangeSelf": false,
+        "MealStateTitle": "خارج از محدوده برنامه زمانبندی رزرو",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 1,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [
+          {
+            "ID": 1,
+            "Name": "غذا",
+            "_Total": 0
+          }
+        ],
+        "FoodMenu": [
+          {
+            "FoodId": 80,
+            "FoodName": "بسته هفتگی صبحانه(شش وعده) تخم مرغ 5 عدد+حلوا شکری+پنیر +کره+مربا",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 11,
+                "SelfName": "مجتمع کوثر (15خرداد)",
+                "Price": 6000000,
+                "Yarane": 5100000,
+                "ShowPrice": 6000000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 15,
+                "SelfName": "سلف سرویس دختران",
+                "Price": 6000000,
+                "Yarane": 5100000,
+                "ShowPrice": 6000000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              }
+            ]
+          }
+        ],
+        "LastReserved": []
+      },
+      {
+        "Id": 11,
+        "Date": "1405/09/17",
+        "MiladiDayDate": "2026-12-8",
+        "DayName": "سه شنبه",
+        "MealId": 2,
+        "MealName": "ناهار",
+        "MealState": 4,
+        "CanChangeSelf": false,
+        "MealStateTitle": "خارج از محدوده برنامه زمانبندی رزرو",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 1,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [
+          {
+            "ID": 1,
+            "Name": "غذا",
+            "_Total": 0
+          }
+        ],
+        "FoodMenu": [
+          {
+            "FoodId": 85,
+            "FoodName": "چلو خورشت بادمجان",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 11,
+                "SelfName": "مجتمع کوثر (15خرداد)",
+                "Price": 3100000,
+                "Yarane": 2600000,
+                "ShowPrice": 3100000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 15,
+                "SelfName": "سلف سرویس دختران",
+                "Price": 3100000,
+                "Yarane": 2600000,
+                "ShowPrice": 3100000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 16,
+                "SelfName": "سلف سرویس پسران",
+                "Price": 3100000,
+                "Yarane": 2600000,
+                "ShowPrice": 3100000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 17,
+                "SelfName": "دانشکده معماری وشهرسازی",
+                "Price": 3100000,
+                "Yarane": 2600000,
+                "ShowPrice": 3100000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 65,
+            "FoodName": "کلم پلوشیرازی+ترشی",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 15,
+                "SelfName": "سلف سرویس دختران",
+                "Price": 3450000,
+                "Yarane": 2950000,
+                "ShowPrice": 3450000,
+                "MaxReserveCount": 125,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 65,
+            "FoodName": "کلم پلوشیرازی+ترشی",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 17,
+                "SelfName": "دانشکده معماری وشهرسازی",
+                "Price": 3450000,
+                "Yarane": 2950000,
+                "ShowPrice": 3450000,
+                "MaxReserveCount": 25,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 170,
+            "FoodName": "چیز برگر",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 1950000,
+                "Yarane": 1900000,
+                "ShowPrice": 1950000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 172,
+            "FoodName": "کوکتل ساده",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 1750000,
+                "Yarane": 1700000,
+                "ShowPrice": 1750000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 175,
+            "FoodName": "هات داگ سبزیجات",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 2500000,
+                "Yarane": 2150000,
+                "ShowPrice": 2500000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 169,
+            "FoodName": "سوسیس بندری (بوفه- مکمل )",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 2500000,
+                "Yarane": 2150000,
+                "ShowPrice": 2500000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 65,
+            "FoodName": "کلم پلوشیرازی+ترشی",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 16,
+                "SelfName": "سلف سرویس پسران",
+                "Price": 3450000,
+                "Yarane": 2950000,
+                "ShowPrice": 3450000,
+                "MaxReserveCount": 180,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 65,
+            "FoodName": "کلم پلوشیرازی+ترشی",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 11,
+                "SelfName": "مجتمع کوثر (15خرداد)",
+                "Price": 3450000,
+                "Yarane": 2950000,
+                "ShowPrice": 3450000,
+                "MaxReserveCount": 160,
+                "HasDailySale": false
+              }
+            ]
+          }
+        ],
+        "LastReserved": []
+      },
+      {
+        "Id": 12,
+        "Date": "1405/09/17",
+        "MiladiDayDate": "2026-12-8",
+        "DayName": "سه شنبه",
+        "MealId": 3,
+        "MealName": "شام",
+        "MealState": 4,
+        "CanChangeSelf": false,
+        "MealStateTitle": "خارج از محدوده برنامه زمانبندی رزرو",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 1,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [
+          {
+            "ID": 1,
+            "Name": "غذا",
+            "_Total": 0
+          }
+        ],
+        "FoodMenu": [
+          {
+            "FoodId": 40,
+            "FoodName": "خوراک شنسل مرغ+گوجه +خیارشور+نان",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 11,
+                "SelfName": "مجتمع کوثر (15خرداد)",
+                "Price": 2400000,
+                "Yarane": 1900000,
+                "ShowPrice": 2400000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 15,
+                "SelfName": "سلف سرویس دختران",
+                "Price": 2400000,
+                "Yarane": 1900000,
+                "ShowPrice": 2400000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 137,
+            "FoodName": "ساندویج سرد(مرغ)",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 11,
+                "SelfName": "مجتمع کوثر (15خرداد)",
+                "Price": 3500000,
+                "Yarane": 3000000,
+                "ShowPrice": 3500000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 15,
+                "SelfName": "سلف سرویس دختران",
+                "Price": 3500000,
+                "Yarane": 3000000,
+                "ShowPrice": 3500000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 167,
+            "FoodName": "ژامبون",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 1700000,
+                "Yarane": 1650000,
+                "ShowPrice": 1700000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 169,
+            "FoodName": "سوسیس بندری (بوفه- مکمل )",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 2250000,
+                "Yarane": 1900000,
+                "ShowPrice": 2250000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 115,
+            "FoodName": "فلافل +گوجه+خیارشور +نان",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 1950000,
+                "Yarane": 1900000,
+                "ShowPrice": 1950000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 173,
+            "FoodName": "برگر ساده",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 2500000,
+                "Yarane": 2150000,
+                "ShowPrice": 2500000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          }
+        ],
+        "LastReserved": []
+      }
+    ]
+  },
+  {
+    "GroupId": 1023,
+    "DayId": 4,
+    "DayDate": "1405/09/18",
+    "MiladiDayDate": "2026-12-09T00:00:00",
+    "DayTitle": "چهارشنبه",
+    "DayState": 0,
+    "DayStateTitle": "فعال",
+    "ActiveDay": false,
+    "Meals": [
+      {
+        "Id": 13,
+        "Date": "1405/09/18",
+        "MiladiDayDate": "2026-12-9",
+        "DayName": "چهارشنبه",
+        "MealId": 1,
+        "MealName": "صبحانه",
+        "MealState": 5,
+        "CanChangeSelf": false,
+        "MealStateTitle": "برنامه رزرو تعریف نشده است",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 1,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [],
+        "FoodMenu": [],
+        "LastReserved": []
+      },
+      {
+        "Id": 14,
+        "Date": "1405/09/18",
+        "MiladiDayDate": "2026-12-9",
+        "DayName": "چهارشنبه",
+        "MealId": 2,
+        "MealName": "ناهار",
+        "MealState": 0,
+        "CanChangeSelf": false,
+        "MealStateTitle": "فعال",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 1,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [
+          {
+            "ID": 1,
+            "Name": "غذا",
+            "_Total": 0
+          }
+        ],
+        "FoodMenu": [
+          {
+            "FoodId": 146,
+            "FoodName": "زرشک پلو با مرغ+سیب زمینی  ( )",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 11,
+                "SelfName": "مجتمع کوثر (15خرداد)",
+                "Price": 3700000,
+                "Yarane": 3200000,
+                "ShowPrice": 3700000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 15,
+                "SelfName": "سلف سرویس دختران",
+                "Price": 3700000,
+                "Yarane": 3200000,
+                "ShowPrice": 3700000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 16,
+                "SelfName": "سلف سرویس پسران",
+                "Price": 3700000,
+                "Yarane": 3200000,
+                "ShowPrice": 3700000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 17,
+                "SelfName": "دانشکده معماری وشهرسازی",
+                "Price": 3700000,
+                "Yarane": 3200000,
+                "ShowPrice": 3700000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 166,
+            "FoodName": "هات داگ ساده",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 1950000,
+                "Yarane": 1900000,
+                "ShowPrice": 1950000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 173,
+            "FoodName": "برگر ساده",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 1550000,
+                "Yarane": 1500000,
+                "ShowPrice": 1550000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 170,
+            "FoodName": "چیز برگر",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 3500000,
+                "Yarane": 3000000,
+                "ShowPrice": 3500000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 115,
+            "FoodName": "فلافل +گوجه+خیارشور +نان",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 1950000,
+                "Yarane": 1900000,
+                "ShowPrice": 1950000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          }
+        ],
+        "LastReserved": []
+      },
+      {
+        "Id": 15,
+        "Date": "1405/09/18",
+        "MiladiDayDate": "2026-12-9",
+        "DayName": "چهارشنبه",
+        "MealId": 3,
+        "MealName": "شام",
+        "MealState": 0,
+        "CanChangeSelf": false,
+        "MealStateTitle": "فعال",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 1,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [
+          {
+            "ID": 1,
+            "Name": "غذا",
+            "_Total": 0
+          }
+        ],
+        "FoodMenu": [
+          {
+            "FoodId": 82,
+            "FoodName": "خوراک کوبیده+گوجه+ نان",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 11,
+                "SelfName": "مجتمع کوثر (15خرداد)",
+                "Price": 2900000,
+                "Yarane": 2400000,
+                "ShowPrice": 2900000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 15,
+                "SelfName": "سلف سرویس دختران",
+                "Price": 2900000,
+                "Yarane": 2400000,
+                "ShowPrice": 2900000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 165,
+            "FoodName": "کوکتل تنوری",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 3550000,
+                "Yarane": 3050000,
+                "ShowPrice": 3550000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 170,
+            "FoodName": "چیز برگر",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 1950000,
+                "Yarane": 1900000,
+                "ShowPrice": 1950000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 178,
+            "FoodName": "لقمه کوبیده مرغ",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 1950000,
+                "Yarane": 1900000,
+                "ShowPrice": 1950000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 169,
+            "FoodName": "سوسیس بندری (بوفه- مکمل )",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 2500000,
+                "Yarane": 2150000,
+                "ShowPrice": 2500000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          }
+        ],
+        "LastReserved": []
+      }
+    ]
+  },
+  {
+    "GroupId": 1023,
+    "DayId": 5,
+    "DayDate": "1405/09/19",
+    "MiladiDayDate": "2026-12-10T00:00:00",
+    "DayTitle": "پنج شنبه",
+    "DayState": 0,
+    "DayStateTitle": "فعال",
+    "ActiveDay": false,
+    "Meals": [
+      {
+        "Id": 16,
+        "Date": "1405/09/19",
+        "MiladiDayDate": "2026-12-10",
+        "DayName": "پنج شنبه",
+        "MealId": 1,
+        "MealName": "صبحانه",
+        "MealState": 5,
+        "CanChangeSelf": false,
+        "MealStateTitle": "برنامه رزرو تعریف نشده است",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 1,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [],
+        "FoodMenu": [],
+        "LastReserved": []
+      },
+      {
+        "Id": 17,
+        "Date": "1405/09/19",
+        "MiladiDayDate": "2026-12-10",
+        "DayName": "پنج شنبه",
+        "MealId": 2,
+        "MealName": "ناهار",
+        "MealState": 0,
+        "CanChangeSelf": false,
+        "MealStateTitle": "فعال",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 1,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [
+          {
+            "ID": 1,
+            "Name": "غذا",
+            "_Total": 0
+          }
+        ],
+        "FoodMenu": [
+          {
+            "FoodId": 68,
+            "FoodName": "استامبلی گوشت+ماست",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 11,
+                "SelfName": "مجتمع کوثر (15خرداد)",
+                "Price": 3450000,
+                "Yarane": 2950000,
+                "ShowPrice": 3450000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 15,
+                "SelfName": "سلف سرویس دختران",
+                "Price": 3450000,
+                "Yarane": 2950000,
+                "ShowPrice": 3450000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              },
+              {
+                "SelfId": 16,
+                "SelfName": "سلف سرویس پسران",
+                "Price": 3450000,
+                "Yarane": 2950000,
+                "ShowPrice": 3450000,
+                "MaxReserveCount": 0,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 165,
+            "FoodName": "کوکتل تنوری",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 3550000,
+                "Yarane": 3050000,
+                "ShowPrice": 3550000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 168,
+            "FoodName": "هات داک تنوری",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 23,
+                "SelfName": "سلف مکمل (دانشکده علوم داده )",
+                "Price": 3800000,
+                "Yarane": 3300000,
+                "ShowPrice": 3800000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 177,
+            "FoodName": "فیله مرغ",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 3500000,
+                "Yarane": 3000000,
+                "ShowPrice": 3500000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          },
+          {
+            "FoodId": 167,
+            "FoodName": "ژامبون",
+            "PictureUrl": [
+              "default.jpg",
+              ""
+            ],
+            "FoodType": 1,
+            "Compounds": "",
+            "FoodState": 0,
+            "SelfMenu": [
+              {
+                "SelfId": 24,
+                "SelfName": "سلف مکمل دانشکده علوم پایه (نانو)",
+                "Price": 1950000,
+                "Yarane": 1900000,
+                "ShowPrice": 1950000,
+                "MaxReserveCount": 75,
+                "HasDailySale": false
+              }
+            ]
+          }
+        ],
+        "LastReserved": []
+      },
+      {
+        "Id": 18,
+        "Date": "1405/09/19",
+        "MiladiDayDate": "2026-12-10",
+        "DayName": "پنج شنبه",
+        "MealId": 3,
+        "MealName": "شام",
+        "MealState": 5,
+        "CanChangeSelf": false,
+        "MealStateTitle": "برنامه رزرو تعریف نشده است",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 1,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [],
+        "FoodMenu": [],
+        "LastReserved": []
+      }
+    ]
+  },
+  {
+    "GroupId": 1023,
+    "DayId": 6,
+    "DayDate": "1405/09/20",
+    "MiladiDayDate": "2026-12-11T00:00:00",
+    "DayTitle": "جمعه",
+    "DayState": 0,
+    "DayStateTitle": "فعال",
+    "ActiveDay": false,
+    "Meals": [
+      {
+        "Id": 19,
+        "Date": "1405/09/20",
+        "MiladiDayDate": "2026-12-11",
+        "DayName": "جمعه",
+        "MealId": 1,
+        "MealName": "صبحانه",
+        "MealState": 5,
+        "CanChangeSelf": false,
+        "MealStateTitle": "برنامه رزرو تعریف نشده است",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 1,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [],
+        "FoodMenu": [],
+        "LastReserved": []
+      },
+      {
+        "Id": 20,
+        "Date": "1405/09/20",
+        "MiladiDayDate": "2026-12-11",
+        "DayName": "جمعه",
+        "MealId": 2,
+        "MealName": "ناهار",
+        "MealState": 5,
+        "CanChangeSelf": false,
+        "MealStateTitle": "برنامه رزرو تعریف نشده است",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 1,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [],
+        "FoodMenu": [],
+        "LastReserved": []
+      },
+      {
+        "Id": 21,
+        "Date": "1405/09/20",
+        "MiladiDayDate": "2026-12-11",
+        "DayName": "جمعه",
+        "MealId": 3,
+        "MealName": "شام",
+        "MealState": 5,
+        "CanChangeSelf": false,
+        "MealStateTitle": "برنامه رزرو تعریف نشده است",
+        "FoodCountLimit": [
+          {
+            "FoodType": 1,
+            "PriceType": 2,
+            "MaxCount": 1,
+            "TotalCount": 1
+          },
+          {
+            "FoodType": 1,
+            "PriceType": 1,
+            "MaxCount": 0,
+            "TotalCount": 0
+          }
+        ],
+        "FoodTypeMenu": [],
+        "FoodMenu": [],
+        "LastReserved": []
+      }
+    ]
+  }
+]
