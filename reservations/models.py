@@ -52,8 +52,18 @@ class FoodPreference(models.Model):
         (SKIP_AND_NOTIFY, "رزرو نشود و اعلان بده"),
     ]
 
+    # وقتی غذای مورد علاقه در سلف دلخواه نیست (و بر عکس)، کدام مهم‌تر است؟
+    SELF_FIRST = "self_first"  # سلف مهم‌تر است: فقط در سلف دلخواه دنبال غذا میگردد
+    FOOD_FIRST = "food_first"  # غذا مهم‌تر است: غذای اولویت‌دار را در هر سلفی که باشد میگیرد
+
+    MODE_CHOICES = [
+        (SELF_FIRST, "سلف مهم‌تر است"),
+        (FOOD_FIRST, "غذا مهم‌تر است"),
+    ]
+
     user = models.OneToOneField(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
     fallback = models.CharField(max_length=20, choices=FALLBACK_CHOICES, default=ANY_AVAILABLE)
+    priority_mode = models.CharField(max_length=10, choices=MODE_CHOICES, default=SELF_FIRST)
 
 
 class FoodPriority(models.Model):

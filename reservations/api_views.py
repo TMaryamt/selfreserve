@@ -253,6 +253,9 @@ class PreferencesSerializer(serializers.Serializer):
     fallback = serializers.ChoiceField(
         choices=[c[0] for c in FoodPreference.FALLBACK_CHOICES], required=False
     )
+    priority_mode = serializers.ChoiceField(
+        choices=[c[0] for c in FoodPreference.MODE_CHOICES], required=False
+    )
 
     def validate(self, data):
         errors = {}
@@ -289,6 +292,7 @@ def preferences_data(user):
             for d in DislikedFood.objects.filter(user=user).select_related("food")
         ],
         "fallback": preference.fallback if preference else FoodPreference.ANY_AVAILABLE,
+        "priority_mode": preference.priority_mode if preference else FoodPreference.SELF_FIRST,
     }
 
 
@@ -332,8 +336,9 @@ class PreferencesView(APIView):
                     DislikedFood(user=user, food=foods[food_id]) for food_id in d["disliked"]
                 ])
 
-            if "fallback" in d:
-                FoodPreference.objects.update_or_create(user=user, defaults={"fallback": d["fallback"]})
+            if "fallback" in d or "priority_mode" in d:
+                defaults = {key: d[key] for key in ("fallback", "priority_mode") if key in d}
+                FoodPreference.objects.update_or_create(user=user, defaults=defaults)
 
         return Response(preferences_data(user))
 

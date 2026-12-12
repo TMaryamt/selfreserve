@@ -11,6 +11,7 @@ from .constants import DAY_NAMES, SELF_NAMES
 from .jalali import date_to_jalali, site_day_of_week
 from .models import (
     DislikedFood,
+    FoodPreference,
     FoodPrice,
     FoodPriority,
     MealSlot,
@@ -22,41 +23,47 @@ DEFAULT_DAYS = 28  # اگر تاریخ پایان نداشته باشد، چند
 MAX_DAYS = 120     # حداکثر بازه‌ای که حساب میشود
 
 
-def _pick_price(meal_id, self_id, priority_ids, disliked_ids, cache):
+def _pick_price(meal_id, self_id, priority_ids, disliked_ids, mode, cache):
     """
     مبلغ تخمینی یک وعده را پیدا میکند و میگوید بر چه اساسی:
-      priority: قیمت اولین غذای لیست اولویت که برای این وعده و سلف قیمتش را میدانیم
-      average:  میانگین قیمت غذاهای دیده‌شده در این وعده و سلف (بجز غذاهای «نمیخورم»)
+      priority: قیمت اولین غذای لیست اولویت که برای این وعده قیمتش را میدانیم
+      average:  میانگین قیمت غذاهای دیده‌شده در این وعده (بجز غذاهای «نمیخورم»)
       unknown:  هیچ قیمتی نداریم
+    اگر حالت «سلف مهم‌تر» باشد و سلف دلخواه تعیین شده باشد، فقط همان سلف حساب میشود.
+    در حالت «غذا مهم‌تر»، غذای اولویت‌دار هر سلفی حساب میشود.
     """
-    key = (meal_id, self_id)
+    key = (meal_id, self_id, mode)
     if key in cache:
         return cache[key]
 
     rows = FoodPrice.objects.filter(meal_id=meal_id).select_related("food")
-    if self_id is not None:
-        rows = rows.filter(self_id=self_id)
     rows = [r for r in rows if r.food.food_id not in disliked_ids]
 
-    # اگر سلف مشخص نباشد، یک غذا ممکن است در چند سلف باشد؛ بیشترین قیمت را میگیریم
-    # تا برآورد کمتر از واقعیت نشود
+    strict_self = mode == FoodPreference.SELF_FIRST and self_id is not None
+    if strict_self:
+        rows = [r for r in rows if r.self_id == self_id]
+
     by_food = {}
     for r in rows:
-        entry = by_food.setdefault(r.food.food_id, {"name": r.food.name, "prices": []})
-        entry["prices"].append(r.student_price)
+        entry = by_food.setdefault(r.food.food_id, {"name": r.food.name, "prices": {}})
+        entry["prices"][r.self_id] = r.student_price
 
     result = {"price": None, "basis": "unknown", "food_name": None}
     for food_id in priority_ids:
         if food_id in by_food:
-            result = {
-                "price": max(by_food[food_id]["prices"]),
-                "basis": "priority",
-                "food_name": by_food[food_id]["name"],
-            }
+            prices = by_food[food_id]["prices"]
+            # سلف دلخواه اگر غذا را داشت قیمت همان؛ وگرنه بیشترین قیمت تا برآورد کمتر از واقعیت نشود
+            if self_id is not None and self_id in prices:
+                price = prices[self_id]
+            else:
+                price = max(prices.values())
+            result = {"price": price, "basis": "priority", "food_name": by_food[food_id]["name"]}
             break
     else:
-        if rows:
-            prices = [r.student_price for r in rows]
+        # میانگین: ترجیحاً از سلف دلخواه، وگرنه از همه
+        pool = [r for r in rows if self_id is not None and r.self_id == self_id] or rows
+        if pool:
+            prices = [r.student_price for r in pool]
             result = {"price": round(sum(prices) / len(prices)), "basis": "average", "food_name": None}
 
     cache[key] = result
@@ -69,6 +76,8 @@ def build_estimate(user, balance):
     slots = list(MealSlot.objects.filter(user=user))
     priority_ids = list(FoodPriority.objects.filter(user=user).values_list("food__food_id", flat=True))
     disliked_ids = set(DislikedFood.objects.filter(user=user).values_list("food__food_id", flat=True))
+    preference = FoodPreference.objects.filter(user=user).first()
+    mode = preference.priority_mode if preference else FoodPreference.SELF_FIRST
 
     # بازه‌ای که حساب میشود: از امروز (یا تاریخ شروع، اگر بعد از امروز باشد) تا تاریخ پایان
     today = timezone.localdate()
@@ -93,7 +102,7 @@ def build_estimate(user, balance):
             for slot in slots:
                 if slot.day_of_week != weekday:
                     continue
-                pick = _pick_price(slot.meal_id, slot.self_id, priority_ids, disliked_ids, cache)
+                pick = _pick_price(slot.meal_id, slot.self_id, priority_ids, disliked_ids, mode, cache)
                 if pick["price"] is None:
                     unknown_count += 1
                 else:

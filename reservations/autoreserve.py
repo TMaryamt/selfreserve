@@ -26,32 +26,63 @@ def student_price(self_item):
     return self_item["price"] - self_item["yarane"]
 
 
-def build_options(meal, slot, priority_ids, disliked_ids, fallback):
+def build_options(meal, slot, priority_ids, disliked_ids, fallback, mode=FoodPreference.SELF_FIRST):
     """
     فهرست مرتب گزینه‌ها برای یک وعده: هر گزینه (غذا، سلف) است.
-    اول غذاهای لیست اولویت به ترتیب؛ بعد، اگر گزینه آخر «هر غذای موجود» باشد،
-    بقیه غذاها از ارزان به گران. غذاهای «نمیخورم» هیچ‌وقت نمیآیند.
+    غذاهای «نمیخورم» و سلف‌هایی که قیمت ندارند هیچ‌وقت نمیآیند.
+
+    mode مشخص میکند وقتی «سلف دلخواه» و «غذای مورد علاقه» با هم جور نیستند، کدام مهم‌تر است:
+      self_first: فقط در سلف دلخواه دنبال غذا میگردد (غذای اولویت‌دار یک سلف دیگر را نمیگیرد).
+      food_first: غذای اولویت‌دار را در هر سلفی که باشد میگیرد؛ ولی اگر آن غذا در سلف دلخواه
+                  هم باشد، همان سلف را انتخاب میکند.
+    اگر سلف دلخواهی تعیین نشده باشد، هر دو حالت یکی هستند.
     """
-    options = {}
+    preferred = slot.self_id
+
+    # برای هر غذا: سلف‌هایی که آن را میدهند (و قیمت دارند)
+    offers = {}
     for food in meal["foods"]:
         if food["food_id"] in disliked_ids:
             continue
-
-        # سلفی که برای این غذا قیمت تعریف نکرده (قیمت کامل 0) را نادیده میگیریم
         selfs = [s for s in food["selfs"] if s["price"] > 0]
-        if slot.self_id is not None:
-            selfs = [s for s in selfs if s["self_id"] == slot.self_id]
-        if not selfs:
-            continue
+        if selfs:
+            offers[food["food_id"]] = (food, selfs)
 
-        # اگر سلف مشخص نباشد و غذا در چند سلف باشد، ارزان‌ترین سلف
-        options[food["food_id"]] = (food, min(selfs, key=student_price))
+    def pick_self(selfs):
+        # سلف دلخواه اگر غذا را داشت، وگرنه ارزان‌ترین سلف
+        if preferred is not None:
+            for s in selfs:
+                if s["self_id"] == preferred:
+                    return s
+        return min(selfs, key=student_price)
 
-    ordered = [options[i] for i in priority_ids if i in options]
+    # در حالت «سلف مهم‌تر»، فقط سلف دلخواه را در نظر میگیریم
+    if mode == FoodPreference.SELF_FIRST and preferred is not None:
+        offers = {
+            food_id: (food, [s for s in selfs if s["self_id"] == preferred])
+            for food_id, (food, selfs) in offers.items()
+        }
+        offers = {food_id: value for food_id, value in offers.items() if value[1]}
+
+    # اول غذاهای لیست اولویت، به ترتیب
+    ordered = [
+        (offers[food_id][0], pick_self(offers[food_id][1]))
+        for food_id in priority_ids
+        if food_id in offers
+    ]
 
     if fallback == FoodPreference.ANY_AVAILABLE:
-        rest = [o for food_id, o in options.items() if food_id not in priority_ids]
-        rest.sort(key=lambda o: (student_price(o[1]), o[0]["food_name"]))
+        rest = [
+            (food, pick_self(selfs))
+            for food_id, (food, selfs) in offers.items()
+            if food_id not in priority_ids
+        ]
+        # ارزان‌ترین‌ها اول؛ ولی غذاهای سلف دلخواه از بقیه جلوترند
+        rest.sort(key=lambda o: (
+            0 if preferred is not None and o[1]["self_id"] == preferred else 1,
+            student_price(o[1]),
+            o[0]["food_name"],
+        ))
         ordered += rest
 
     return ordered
@@ -122,6 +153,7 @@ def run_for_user(user, client, dry_run=False, weeks=(0, 1), max_reservations=Non
     disliked_ids = set(DislikedFood.objects.filter(user=user).values_list("food__food_id", flat=True))
     preference = FoodPreference.objects.filter(user=user).first()
     fallback = preference.fallback if preference else FoodPreference.ANY_AVAILABLE
+    mode = preference.priority_mode if preference else FoodPreference.SELF_FIRST
 
     balance = client.get_credit()
     results = []
@@ -151,7 +183,7 @@ def run_for_user(user, client, dry_run=False, weeks=(0, 1), max_reservations=Non
             if (meal["date"], meal["meal_id"]) in reserved_keys:
                 continue
 
-            options = build_options(meal, slot, priority_ids, disliked_ids, fallback)
+            options = build_options(meal, slot, priority_ids, disliked_ids, fallback, mode)
             status, message, food_name, self_name, price = reserve_meal(
                 client, meal, options, balance, fallback, dry_run
             )
